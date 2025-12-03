@@ -1,0 +1,75 @@
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.profile-container h1 {
+  color: #333;
+}
+
+.profile-container p {
+  color: #555;
+}
+
+.profile-page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0f0f0f, #141414);
+  color: #fff;
+}
+
+.navbar {
+  width: 100%;
+  padding: 15px 30px;
+  background: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profile-box {
+  max-width: 900px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.profile-box.bordered {
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+.personal-info,
+.score-section,
+.records {
+  margin-top: 12px;
+}
+
+.score {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffd400;
+}
+
+.records ul {
+  list-style: none;
+  padding: 0;
+}
+
+.records li {
+  padding: 6px 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+}
+
+@media (max-width: 600px) {
+  .profile-box {
+    margin: 20px;
+    padding: 16px;
+  }
+}

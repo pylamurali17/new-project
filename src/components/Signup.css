@@ -1,0 +1,47 @@
+/* Basic styles for the signup form placed inside the login page */
+.signup-box {
+  width: 350px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  margin-top: 16px;
+}
+
+.signup-box h3 {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.signup-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+}
+
+.signup-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.signup-submit {
+  flex: 1;
+  padding: 10px;
+  background: #ffd400;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  padding: 10px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+}
